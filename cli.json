@@ -1,21 +1,21 @@
 {
-    "version": "0.13.5",
+    "version": "0.13.6",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/entireio/cli/releases/download/v0.13.5/entire_windows_amd64.zip",
+            "url": "https://github.com/entireio/cli/releases/download/v0.13.6/entire_windows_amd64.zip",
             "bin": [
                 "git-remote-entire.exe",
                 "entire.exe"
             ],
-            "hash": "e6f28517a58bac19d4860ccd61b08e02485b5b89d26a352a8bece0ef1ab26687"
+            "hash": "1c2802613e38aee3afbc5ee4cd847fb800214d91dcd69c850133ef69a736a257"
         },
         "arm64": {
-            "url": "https://github.com/entireio/cli/releases/download/v0.13.5/entire_windows_arm64.zip",
+            "url": "https://github.com/entireio/cli/releases/download/v0.13.6/entire_windows_arm64.zip",
             "bin": [
                 "git-remote-entire.exe",
                 "entire.exe"
             ],
-            "hash": "b0d63cbd4d9ec93e94c4bd4c23424ccc668ed50eff73debfc84c00625a4e43ce"
+            "hash": "ad0b0eb2e1d7cb73f382790302de858654c12531143d38e0df0000f01b7ec8ae"
         }
     },
     "homepage": "https://github.com/entireio/cli",
